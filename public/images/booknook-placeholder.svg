@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="BookNook project placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#160303"/>
+      <stop offset="55%" stop-color="#080000"/>
+      <stop offset="100%" stop-color="#1e0202"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ce2626"/>
+      <stop offset="100%" stop-color="#9c0505"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <circle cx="220" cy="120" r="230" fill="#9c0505" opacity="0.08"/>
+  <g opacity="0.5">
+    <rect x="110" y="90" width="980" height="300" rx="28" fill="#ffffff" fill-opacity="0.03" stroke="#ffffff" stroke-opacity="0.08"/>
+    <rect x="150" y="135" width="180" height="14" rx="7" fill="url(#accent)"/>
+    <g fill="#ffffff" fill-opacity="0.1">
+      <rect x="150" y="195" width="120" height="160" rx="10"/>
+      <rect x="295" y="195" width="120" height="160" rx="10"/>
+      <rect x="440" y="195" width="120" height="160" rx="10"/>
+      <rect x="585" y="195" width="120" height="160" rx="10"/>
+      <rect x="730" y="195" width="120" height="160" rx="10"/>
+      <rect x="875" y="195" width="120" height="160" rx="10"/>
+    </g>
+  </g>
+  <text x="110" y="620" font-family="Inter, Arial, sans-serif" font-size="145" font-weight="900" letter-spacing="-7" fill="#ffffff" fill-opacity="0.1">BookNook</text>
+  <text x="114" y="670" font-family="monospace" font-size="18" letter-spacing="8" fill="#ce2626">FULL STACK · BOOK LIBRARY</text>
+</svg>

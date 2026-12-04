@@ -1,26 +1,128 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-brand: #ce2626;
+  --color-brand-deep: #9c0505;
+  --color-ink: #0a0000;
+  --font-sans: var(--font-inter), Inter, ui-sans-serif, system-ui, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 6rem;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  color: #f0f0f0;
+  background-color: #0a0000;
+  background-image:
+    radial-gradient(circle at 20% 30%, #ce262633 0%, transparent 40%),
+    radial-gradient(circle at 80% 70%, #9c050526 0%, transparent 45%),
+    radial-gradient(circle, transparent 0%, #00000080 100%),
+    linear-gradient(135deg, #2c0000 0%, #000000 50%, #120000 100%);
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  position: relative;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  z-index: -1;
+  background: radial-gradient(circle, #ff000008 0%, transparent 70%);
+  animation: ambient-float 15s ease-in-out infinite alternate;
+  pointer-events: none;
+}
+
+@keyframes ambient-float {
+  from {
+    transform: translate(0, 0);
+  }
+  to {
+    transform: translate(5%, 5%);
+  }
+}
+
+::selection {
+  background: #ce262655;
+  color: #ffffff;
+}
+
+*:focus-visible {
+  outline: 2px solid #ce2626;
+  outline-offset: 3px;
+}
+
+.gradient-text {
+  background: linear-gradient(to right, #ce2626, #9c0505);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.gradient-bg {
+  background: linear-gradient(to right, #ce2626, #9c0505);
+}
+
+.glass-panel {
+  background: rgb(255 255 255 / 0.02);
+  border: 1px solid rgb(255 255 255 / 0.05);
+  backdrop-filter: blur(40px);
+}
+
+.spin-slow {
+  animation: spin 20s linear infinite;
+}
+
+.scroll-cue {
+  animation: scroll-cue 2s ease-in-out infinite;
+}
+
+@keyframes scroll-cue {
+  0%,
+  100% {
+    transform: translateY(0);
+    opacity: 0.5;
+  }
+  50% {
+    transform: translateY(6px);
+    opacity: 1;
+  }
+}
+
+.hide-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  body::before,
+  .spin-slow,
+  .scroll-cue {
+    animation: none !important;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
 }
