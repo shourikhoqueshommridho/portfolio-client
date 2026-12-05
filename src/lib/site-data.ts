@@ -21,13 +21,13 @@ export const site = {
 } as const;
 
 export const navLinks = [
-  { name: "Home", href: "#home", icon: "code" as IconKey },
+  { name: "Home", href: "#home", icon: "home" as IconKey },
   { name: "About", href: "#about", icon: "graduation" as IconKey },
   { name: "Skills", href: "#skills", icon: "code" as IconKey },
   { name: "Journey", href: "#journey", icon: "award" as IconKey },
   { name: "Projects", href: "#projects", icon: "frontend" as IconKey },
   { name: "Services", href: "#services", icon: "sparkles" as IconKey },
-  { name: "Contact", href: "#contact", icon: "auth" as IconKey },
+  { name: "Contact", href: "#contact", icon: "contact" as IconKey },
 ];
 
 export const heroTitles = [

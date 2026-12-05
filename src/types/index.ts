@@ -23,6 +23,8 @@ export type IconKey =
   | "database"
   | "auth"
   | "code"
+  | "home"
+  | "contact"
   | "graduation"
   | "book"
   | "calendar"
